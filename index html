@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TERPATRIBAND - Portofolio</title>
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+  <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+  <nav>
+    <div class="logo">TERPATRIBAND</div>
+    <div class="menu-toggle" id="menu-toggle">&#9776;</div>
+    <ul id="nav-links">
+      <li><a href="#home" class="active">Home</a></li>
+      <li><a href="#tentang">Tentang</a></li>
+      <li><a href="#lagu">Daftar Lagu</a></li>
+      <li><a href="#personel">Personel</a></li>
+      <li><a href="#saluran">Saluran</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <header id="home"  data-aos="flip-down"
+    data-aos-duration="1000">
+      <h1>TERPATRIBAND</h1>
+      <p>nada dan bait yang terdiri dari setiap kisah yang terpatri</p>
+    </header>
+
+    <section id="tentang" data-aos="fade-up"
+    data-aos-duration="1000">
+      <h2 class="title">Tentang</h2>
+      <div class="card" data-aos="zoom-in-up">
+        <img src="img/gambar_logo.jpeg" alt="Ilustrasi band TERPATRIBAND">
+        <p>
+          <strong>TERPATRIBAND</strong> adalah band yang dikembangkan oleh sekelompok pemuda 
+          dengan chemistry kuat dalam musik. Nama "TERPATRI" berarti keterikatan mendalam, 
+          seolah-olah setiap nada dan lirik terpatri di hati pendengarnya.
+        </p>
+      </div>
+    </section>
+
+    <section id="lagu" data-aos="zoom-out-up"
+    data-aos-duration="1000">
+      <h2>Daftar Lagu</h2>
+      <ul>
+        <li><strong>SIRATAN</strong> – (Coming Soon)</li>
+        <li><strong>SANUBARI DALAM HATI</strong> – (Coming Soon)</li>
+        <li><strong>MERAYAKAN KEHAMPAAN</strong> - (Coming Soon)</li>
+        <li><strong>BERAT YANG KUTIMPANG</strong> - (Coming Soon)</li>
+      </ul>
+    </section>
+
+    <section id="personel team1" 
+    data-aos="fade-zoom-in"
+    data-aos-easing="ease-in-back"
+    data-aos-delay="0">
+      <h2>Personel team1</h2>
+      <div class="grid" 
+      data-aos="fade-down"
+      data-aos-duration="1000">
+        <div class="card" data-aos="zoom-in-up" data-aos-duration="1000">
+          <img src="img/gambar 1.jpg" alt="Foto Yapran - Vokalis">
+          <h3>Yapran</h3>
+          <p>Vokalis</p>
+        </div>
+         <div class="card" data-aos="zoom-in-up" data-aos-duration="1000">
+          <img src="img/wallpaper.jpg" alt="Foto Galangs - Drumer">
+          <h3>eca</h3>
+          <p>vokalis 2</p>
+           </div>
+        <div class="card" data-aos="zoom-in-up" data-aos-duration="1000">
+          <img src="img/Gambar_2.jpg" alt="Foto Bagoes - Gitaris">
+          <h3>Bagoes</h3>
+          <p>Gitaris</p>
+        </div>
+        <div class="card" data-aos="zoom-in-up" data-aos-duration="1000">
+          <img src="img/gambar_4j.jpg" alt="Foto Jekky - Gitaris">
+          <h3>Jekky</h3>
+          <p>Gitaris</p>
+        </div>
+        <div class="card" data-aos="zoom-in-up" data-aos-duration="1000">
+          <img src="/BELAJAR INDEX HTML DAN  CSS/" alt="Foto Galangs - Drumer">
+          <h3>Galangs</h3>
+          <p>Drumer</p>
+        </div>
+        </div>
+    </section>
+
+ <section id="personel team2" 
+    data-aos="fade-zoom-in"
+    data-aos-easing="ease-in-back"
+    data-aos-delay="0">
+      <h2>Personel team2</h2>
+       <div class="grid" 
+      data-aos="fade-down"
+      data-aos-duration="1000">
+        <div class="card" data-aos="zoom-in-up" data-aos-duration="1000">
+          <img src="img/gambar 1.jpg" alt="Foto Yapran - Vokalis">
+          <h3>Yapran</h3>
+          <p>Vokalis</p> <high></high>
+          </div>
+          
+      
+
+    <section id="saluran" data-aos="fade-up"
+    data-aos-duration="1000">
+      <h2>SALURAN</h2>
+      <div class="social">
+        <a href="https://youtube.com/@terpatri2025?si=GWsRKP9VBv2Smz3j" target="_blank" rel="noopener noreferrer" class="youtube">Youtube</a>
+        <a href="https://www.instagram.com/terpatriband_/" target="_blank" rel="noopener noreferrer" class="instagram">Instagram</a>
+      </div>
+    </section>
+  </main>
+  
+  <footer>
+    <p>© 2025 TERPATRIBAND. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script>
+    AOS.init();
+  </script>
+</body>
+</html>

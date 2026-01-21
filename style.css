@@ -1,0 +1,338 @@
+/* RESET */
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  /* Asumsi font Poppins sudah di-load */
+  font-family: 'Poppins', sans-serif; 
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* BODY */
+body {
+  line-height: 1.6;
+  /* Menggunakan satu set background yang bersih */
+  background: #f5f7fa; /* putih lembut */
+  color: #0b203f;
+  /* Jika ingin menggunakan background transparan, pastikan ini yang dipilih */
+  background: rgba(11, 32, 63, 0.85); 
+ 
+}
+
+/* NAVBAR */
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  background: rgba(11, 32, 63, 0.85); /* navy transparan */
+  backdrop-filter: blur(8px);
+  z-index: 1000;
+}
+
+nav .logo {
+  font-size: 1.6rem;
+  font-weight: bold;
+  letter-spacing: 2px;
+  color: #e8edf0; /* biru muda */
+}
+
+nav ul {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+}
+
+nav ul li a {
+  text-decoration: none;
+  font-size: 1rem;
+  color: #f5f7fa;
+  transition: 0.3s;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+  color: #a9c8d8; /* biru muda highlight */
+}
+
+/* Hamburger Menu */
+.menu-toggle {
+  display: none;
+  font-size: 28px;
+  color: #f5f7fa;
+  cursor: pointer;
+  z-index: 1001;
+}
+
+/* HEADER */
+header {
+  height: 120vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 25px;
+  /* Blok header duplikat yang menyebabkan eror/kebingungan telah digabung */
+  background: linear-gradient(rgba(11, 32, 63, 0.7), rgba(11, 32, 63, 0.7)),
+              url(img/wallpaper.jpg) center/cover no-repeat;
+}
+
+header h1 {
+  font-size: 4rem;
+  color: #f5f7fa;
+  margin-bottom: 15px;
+}
+
+header p {
+  max-width: 650px;
+  font-size: 1.3rem;
+  color: #a9c8d8;
+}
+
+/* SECTION */
+section {
+  padding: 100px 50px;
+}
+
+section h2 {
+  max-width: 570px;
+  margin: 50px auto 40px;
+  display: block; /* Menggunakan block agar margin auto berfungsi */
+  font-size: 2rem;
+  text-align: center;
+  background: linear-gradient(135deg, #6a8494, #a9c8d8);
+  padding: 8px 20px;
+  color: #0b203f;
+  border-radius: 15px;
+  border-bottom: 4px solid #f5f7fa;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+/* TENTANG */
+#tentang {
+  max-width: 540px;
+  margin: 30px auto;
+  padding: 24px;
+  text-align: center;
+  background: linear-gradient(135deg,#8a929e, #3e6f91);
+  border-radius: 20px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+  color: #0b203f;
+} 
+
+#tentang .card img {
+  height: auto; /* Menggunakan auto agar aspek rasio terjaga */
+  width: 100%; /* Disesuaikan dari 500% menjadi 100% */
+  border-radius: 10px; /* Diperbaiki dari 1px agar lebih menarik */
+  margin-bottom: 15px; /* Disesuaikan dari 1px */
+}
+
+#tentang p {
+  font-size: 1.3rem;
+  color: #f5f7fa;
+}
+
+/* DAFTAR LAGU */
+#lagu {
+  max-width: 500px;
+  margin: 50px auto;
+  padding: 20px;
+  text-align: center;
+  background: linear-gradient(135deg,#8a929e, #3e6f91);
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+  color: #431a0f;
+}
+
+#lagu ul {
+  list-style: none;
+  padding: 0;
+  width: 100%;
+}
+
+#lagu ul li {
+  margin: 12px 0;
+  padding: 10px;
+  font-size: 1.1rem;
+  background: rgba(255,255,255,0.1);
+  border-radius: 10px;
+  color:  #344a6c; /* Menambahkan warna agar terbaca */
+  transition: 0.3s;
+}
+
+#lagu ul li:hover {
+  background: rgba(255,255,255,0.2);
+  transform: translateY(-3px);
+}
+
+/* PERSONEL */
+#personel team1 {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+#personel team1 h2 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: linear-gradient(135deg, #8a929e, #3e6f91);
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.card h3 {
+  margin: 10px 0 5px;
+  color: #f5f7fa; /* Menambahkan warna agar terbaca */
+}
+
+.card p {
+  font-size: 0.9rem;
+  color: #eee;
+}
+
+
+/* SALURAN */
+#saluran {
+  max-width: 550px;
+  margin: 30px auto;
+  padding: 30px;
+  text-align: center;
+  background: linear-gradient(135deg, #8a929e, #3e6f91);
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3); /* Disesuaikan */
+  color: #0b203f;
+}
+
+#saluran h2 {
+  font-size: 2rem;
+  letter-spacing: 2px;
+  /* Menggunakan warna yang kontras dengan background section */
+  border-bottom: 4px solid #a9c8d8; 
+  padding-bottom: 5px;
+}
+
+.social {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.social a {
+  padding: 15px 30px;
+  border-radius: 30px;
+  font-weight: bold;
+  color: #fff;
+  text-decoration: none;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
+}
+
+.social a.youtube {
+  background: linear-gradient(45deg, #ff0000, #c4302b);
+}
+
+.social a.instagram {
+  background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #bc1888, #833ab4);
+}
+
+.social a:hover {
+  filter: brightness(1.1);
+  transform: scale(1.05);
+}
+
+/* FOOTER */
+footer {
+  margin-top: 50px;
+  padding: 20px;
+  text-align: center;
+  font-size: 0.9rem;
+  background: #0b203f;
+  color: #f5f7fa;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  nav {
+    padding: 15px 20px;
+  }
+  
+  nav ul {
+    flex-direction: column;
+    position: absolute;
+    top: 60px;
+    right: 20px; /* Sesuaikan agar menu tidak menempel di kanan */
+    width: 200px;
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+    border-radius: 8px;
+    background: #0b203f;
+    transition: max-height 0.4s ease, opacity 0.4s ease;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5); /* Menambah shadow untuk pemisah */
+  }
+
+  nav ul.show {
+    max-height: 500px;
+    opacity: 1;
+    padding: 10px;
+  }
+
+  nav ul li {
+    margin: 10px 0;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+  
+  header h1 {
+    font-size: 3rem;
+  }
+  
+  header p {
+    font-size: 1.1rem;
+  }
+
+  section {
+    padding: 80px 20px;
+  }
+  
+  section h2 {
+    font-size: 1.7rem;
+  }
+  
+  .social a {
+    padding: 12px 25px;
+  }
+}
